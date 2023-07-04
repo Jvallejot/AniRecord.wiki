@@ -24,4 +24,4 @@ Las pantallas que podemos encontrar en la aplicación son las siguientes:
  * **Ancestral Navigation**: este patrón de navegación te permite volver a la pantalla Home cuando el usuario pulsa el icono situado arriba a la izquierda de la pantalla, el cuál perdura en esa posición durante toda la ejecución sin sufrir ningún cambio.
 
 ## Diagrama de navegación
-TODO
+<img src="https://github.com/JuanVallejo96/AniRecord/assets/8256351/288745df-d6dd-4b16-878f-d9d502938fec" />
